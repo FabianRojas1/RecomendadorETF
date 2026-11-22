@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-15T16:00:49",
+  "actualizado": "2026-11-22T16:50:37",
   "procesadas": {
     "1a1549bb38284668": {
       "cantidad": 4.79099,
@@ -156,6 +156,35 @@
       "fecha": "2026-11-11",
       "operacion": "compra",
       "ticker": "ADP"
+    },
+    "1a1eb90f7f946477": {
+      "cantidad": 1.07541,
+      "fecha": "2026-11-17",
+      "operacion": "venta",
+      "ticker": "MSFT"
+    },
+    "1a1eb92b6639d15e": {
+      "cantidad": 0.3,
+      "fecha": "2026-11-17",
+      "operacion": "venta",
+      "ticker": "MA"
+    },
+    "1a1eb9a6d5f6ab53": {
+      "cantidad": 4.47371,
+      "fecha": "2026-11-17",
+      "operacion": "compra",
+      "ticker": "DGRO"
+    },
+    "1a1eb9a8e8c12230": {
+      "cantidad": 0.16347,
+      "fecha": "2026-11-17",
+      "operacion": "venta",
+      "ticker": "LLY"
+    },
+    "1a1eb9aa47b5f300": {
+      "descartada": "venta de un activo que no esta en Hapi",
+      "fecha": "2026-11-17",
+      "ticker": "LLY"
     }
   }
 }
