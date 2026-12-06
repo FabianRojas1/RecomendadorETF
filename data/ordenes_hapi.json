@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T17:23:17",
+  "actualizado": "2026-12-06T17:37:26",
   "procesadas": {
     "1a1549bb38284668": {
       "cantidad": 4.79099,
@@ -233,6 +233,83 @@
       "fecha": "2026-11-27",
       "operacion": "compra",
       "ticker": "IEFA"
+    },
+    "1a22ce3016ad7093": {
+      "descartada": "venta de un activo que no esta en Hapi",
+      "fecha": "2026-11-30",
+      "ticker": "USDCUSD"
+    },
+    "1a22ce3810b28f50": {
+      "cantidad": 0.35733,
+      "fecha": "2026-11-30",
+      "operacion": "compra",
+      "ticker": "MCD"
+    },
+    "1a232194836aed6c": {
+      "cantidad": 0.0746,
+      "fecha": "2026-12-01",
+      "operacion": "compra",
+      "ticker": "SPY"
+    },
+    "1a23219f722bbc3f": {
+      "cantidad": 0.06623,
+      "fecha": "2026-12-01",
+      "operacion": "compra",
+      "ticker": "QQQ"
+    },
+    "1a2321ae1d07c241": {
+      "cantidad": 3.37224,
+      "fecha": "2026-12-01",
+      "operacion": "compra",
+      "ticker": "NU"
+    },
+    "1a2321aece4551ca": {
+      "cantidad": 0.27822,
+      "fecha": "2026-12-01",
+      "operacion": "compra",
+      "ticker": "NVDA"
+    },
+    "1a2321c73154e17f": {
+      "cantidad": 0.05106,
+      "fecha": "2026-12-01",
+      "operacion": "compra",
+      "ticker": "META"
+    },
+    "1a2331f7ef09ae6b": {
+      "cantidad": 0.44539,
+      "fecha": "2026-12-01",
+      "operacion": "compra",
+      "ticker": "NVDA"
+    },
+    "1a2331fe06e00c89": {
+      "cantidad": 5.43997,
+      "fecha": "2026-12-01",
+      "operacion": "compra",
+      "ticker": "NU"
+    },
+    "1a241950d0a0be7b": {
+      "cantidad": 0.082,
+      "fecha": "2026-12-04",
+      "operacion": "venta",
+      "ticker": "MA"
+    },
+    "1a24196a66f0fedb": {
+      "cantidad": 0.065,
+      "fecha": "2026-12-04",
+      "operacion": "venta",
+      "ticker": "HCA"
+    },
+    "1a241aef6ccdc93b": {
+      "cantidad": 2.2,
+      "fecha": "2026-12-04",
+      "operacion": "venta",
+      "ticker": "XLV"
+    },
+    "1a241fff028267b2": {
+      "cantidad": 0.045,
+      "fecha": "2026-12-04",
+      "operacion": "venta",
+      "ticker": "CB"
     }
   }
 }

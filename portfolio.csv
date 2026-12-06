@@ -1,20 +1,20 @@
 ticker,asset_name,quantity,entry_price,entry_date,broker,currency,current_value,pct_of_total_portfolio,asset_type,asset_subtype
-SPY,SPDR S&P 500 ETF,3.19035,0.0,,Hapi,USD,2422.89,14.10%,Crecimiento,Indexado
-XLV,Health Care Select Sector SPDR,10.87476,0.0,,Hapi,USD,1921.35,12.19%,Defensiva,Salud
-QQQ,Invesco QQQ Trust,2.68732,0.0,,Hapi,USD,1886.1,10.06%,Crecimiento,Tecnologia
-MA,Mastercard Inc.,0.6626,0.0,,Hapi,USD,397.09876,3.77%,Crecimiento,Financiero
+SPY,SPDR S&P 500 ETF,3.26495,0.0,,Hapi,USD,2477.89,14.10%,Crecimiento,Indexado
+XLV,Health Care Select Sector SPDR,8.67476,0.0,,Hapi,USD,1512.75104,12.19%,Defensiva,Salud
+QQQ,Invesco QQQ Trust,2.75355,0.0,,Hapi,USD,1930.1,10.06%,Crecimiento,Tecnologia
+MA,Mastercard Inc.,0.5806,0.0,,Hapi,USD,341.7773124,3.77%,Crecimiento,Financiero
 MSFT,Microsoft Corp.,0.0,0.0,,Watchlist,USD,0.0,0%,Crecimiento,Tecnologia
-HCA,HCA Healthcare,0.70429,0.0,,Hapi,USD,322.95,2.05%,Defensiva,Salud
+HCA,HCA Healthcare,0.63929,0.0,,Hapi,USD,292.11153,2.05%,Defensiva,Salud
 LAUR,Laureate Education,0.0,0.0,,Watchlist,USD,0.0,0%,Crecimiento,Educacion
-META,Meta Platforms,0.08677,0.0,,Hapi,USD,78.351454,1.20%,Crecimiento,Tecnologia
-NU,Nu Holdings,12.51417,0.0,,Hapi,USD,182.2,1.16%,Global ex-EE.UU.,Financiero LatAm
-CB,Chubb Ltd.,0.71117,0.0,,Hapi,USD,261.62,1.03%,Defensiva,Financiero
+META,Meta Platforms,0.13783,0.0,,Hapi,USD,111.341454,1.20%,Crecimiento,Tecnologia
+NU,Nu Holdings,21.32638,0.0,,Hapi,USD,296.2,1.16%,Global ex-EE.UU.,Financiero LatAm
+CB,Chubb Ltd.,0.66617,0.0,,Hapi,USD,244.6820315,1.03%,Defensiva,Financiero
 BKCH,Bitwise Crypto,0.0,0.0,,Watchlist,USD,0.0,0%,Crecimiento,Blockchain
 RTX,RTX Corp.,0.79391,0.0,,Hapi,USD,153.94,0.98%,Defensiva,Industrial
 DXCM,DexCom Inc.,0.0,0.0,,Watchlist,USD,0.0,0%,Crecimiento,Salud
 VWO,Vanguard FTSE Emerging Markets,1.95748,0.0,,Hapi,USD,113.59,0.72%,Global ex-EE.UU.,Mercados Emergentes
 LLY,Eli Lilly and Co.,0.0,0.0,,Watchlist,USD,0.0,0%,Crecimiento,Salud
-MCD,McDonald's Corp.,1.23744,0.0,,Hapi,USD,302.59,0.65%,Defensiva,Consumo Basico
+MCD,McDonald's Corp.,1.59477,0.0,,Hapi,USD,402.59,0.65%,Defensiva,Consumo Basico
 EME,EMCOR Group,0.0,0.0,,Watchlist,USD,0.0,0%,Sectorial,Industrial
 AVUV,Avantis U.S. Small Cap Value ETF,2.4799,0.0,,Hapi,USD,299.07,0.63%,Crecimiento,Valor Small Cap
 VXUS,Vanguard Total International Stock ETF,5.97627,0.0,,Hapi,USD,498.88,0.63%,Global ex-EE.UU.,Internacional
@@ -80,6 +80,6 @@ EWZ,iShares MSCI Brazil ETF,4.2909,34.9577,2026-10-27,Hapi,USD,150,,Crecimiento,
 TSM,Taiwan Semiconductor Manufacturing Company Limited,0.23265,429.8202,2026-10-27,Hapi,USD,100,,Global ex-EE.UU.,Tecnología (auto)
 XP,XP Inc.,0.0,0.0,2026-10-27,Watchlist,USD,0.0,0%,Global ex-EE.UU.,Financiero (auto)
 DRAM,Roundhill Memory ETF,0.0,0.0,2026-11-03,Watchlist,USD,0.0,0%,Crecimiento,Technology (auto)
-NVDA,NVIDIA Corporation,2.12243,173.2532,2026-11-11,Hapi,USD,350,,Crecimiento,Tecnología (auto)
+NVDA,NVIDIA Corporation,2.84604,173.2532,2026-11-11,Hapi,USD,464,,Crecimiento,Tecnología (auto)
 ADP,"Automatic Data Processing, Inc.",0.32903,303.916,2026-11-11,Hapi,USD,100,,Crecimiento,Tecnología (auto)
 DGRO,iShares Core Dividend Growth ET,4.47371,80.47,2026-11-17,Hapi,USD,360,,Crecimiento,Large Value (auto)
