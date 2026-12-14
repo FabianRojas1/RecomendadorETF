@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T17:37:26",
+  "actualizado": "2026-12-14T00:25:46",
   "procesadas": {
     "1a1549bb38284668": {
       "cantidad": 4.79099,
@@ -310,6 +310,48 @@
       "fecha": "2026-12-04",
       "operacion": "venta",
       "ticker": "CB"
+    },
+    "1a25244fb2b04511": {
+      "cantidad": 0.09988,
+      "fecha": "2026-12-07",
+      "operacion": "compra",
+      "ticker": "SPY"
+    },
+    "1a252455dfd0781d": {
+      "cantidad": 0.11179,
+      "fecha": "2026-12-07",
+      "operacion": "compra",
+      "ticker": "QQQ"
+    },
+    "1a252465b4ad413b": {
+      "cantidad": 0.76216,
+      "fecha": "2026-12-07",
+      "operacion": "compra",
+      "ticker": "IEFA"
+    },
+    "1a25246cf54c405f": {
+      "cantidad": 0.28207,
+      "fecha": "2026-12-07",
+      "operacion": "compra",
+      "ticker": "AMZN"
+    },
+    "1a2524720d3c654a": {
+      "cantidad": 0.11023,
+      "fecha": "2026-12-07",
+      "operacion": "compra",
+      "ticker": "META"
+    },
+    "1a25247f48bad407": {
+      "cantidad": 0.61759,
+      "fecha": "2026-12-07",
+      "operacion": "compra",
+      "ticker": "AVUV"
+    },
+    "1a25248545cede11": {
+      "cantidad": 0.90194,
+      "fecha": "2026-12-07",
+      "operacion": "compra",
+      "ticker": "DGRO"
     }
   }
 }

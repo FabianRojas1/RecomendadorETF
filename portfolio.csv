@@ -1,12 +1,12 @@
 ticker,asset_name,quantity,entry_price,entry_date,broker,currency,current_value,pct_of_total_portfolio,asset_type,asset_subtype
-SPY,SPDR S&P 500 ETF,3.26495,0.0,,Hapi,USD,2477.89,14.10%,Crecimiento,Indexado
+SPY,SPDR S&P 500 ETF,3.36483,0.0,,Hapi,USD,2549.89,14.10%,Crecimiento,Indexado
 XLV,Health Care Select Sector SPDR,8.67476,0.0,,Hapi,USD,1512.75104,12.19%,Defensiva,Salud
-QQQ,Invesco QQQ Trust,2.75355,0.0,,Hapi,USD,1930.1,10.06%,Crecimiento,Tecnologia
+QQQ,Invesco QQQ Trust,2.86534,0.0,,Hapi,USD,2002.09,10.06%,Crecimiento,Tecnologia
 MA,Mastercard Inc.,0.5806,0.0,,Hapi,USD,341.7773124,3.77%,Crecimiento,Financiero
 MSFT,Microsoft Corp.,0.0,0.0,,Watchlist,USD,0.0,0%,Crecimiento,Tecnologia
 HCA,HCA Healthcare,0.63929,0.0,,Hapi,USD,292.11153,2.05%,Defensiva,Salud
 LAUR,Laureate Education,0.0,0.0,,Watchlist,USD,0.0,0%,Crecimiento,Educacion
-META,Meta Platforms,0.13783,0.0,,Hapi,USD,111.341454,1.20%,Crecimiento,Tecnologia
+META,Meta Platforms,0.24806,0.0,,Hapi,USD,183.341454,1.20%,Crecimiento,Tecnologia
 NU,Nu Holdings,21.32638,0.0,,Hapi,USD,296.2,1.16%,Global ex-EE.UU.,Financiero LatAm
 CB,Chubb Ltd.,0.66617,0.0,,Hapi,USD,244.6820315,1.03%,Defensiva,Financiero
 BKCH,Bitwise Crypto,0.0,0.0,,Watchlist,USD,0.0,0%,Crecimiento,Blockchain
@@ -16,12 +16,12 @@ VWO,Vanguard FTSE Emerging Markets,1.95748,0.0,,Hapi,USD,113.59,0.72%,Global ex-
 LLY,Eli Lilly and Co.,0.0,0.0,,Watchlist,USD,0.0,0%,Crecimiento,Salud
 MCD,McDonald's Corp.,1.59477,0.0,,Hapi,USD,402.59,0.65%,Defensiva,Consumo Basico
 EME,EMCOR Group,0.0,0.0,,Watchlist,USD,0.0,0%,Sectorial,Industrial
-AVUV,Avantis U.S. Small Cap Value ETF,2.4799,0.0,,Hapi,USD,299.07,0.63%,Crecimiento,Valor Small Cap
+AVUV,Avantis U.S. Small Cap Value ETF,3.09749,0.0,,Hapi,USD,371.07,0.63%,Crecimiento,Valor Small Cap
 VXUS,Vanguard Total International Stock ETF,5.97627,0.0,,Hapi,USD,498.88,0.63%,Global ex-EE.UU.,Internacional
 JPM,JPMorgan Chase & Co.,0.29107,0.0,,Hapi,USD,98.88,0.63%,Defensiva,Financiero
 UBER,Uber Technologies,1.38642,0.0,,Hapi,USD,97.52,0.62%,Crecimiento,Tecnologia
 BX,Blackstone Inc.,0.84295,0.0,,Hapi,USD,89.89,0.57%,Crecimiento,Financiero
-AMZN,Amazon.com Inc.,0.33245,0.0,,Hapi,USD,83.11,0.53%,Crecimiento,Tecnologia
+AMZN,Amazon.com Inc.,0.61452,0.0,,Hapi,USD,155.11,0.53%,Crecimiento,Tecnologia
 AAPLCO,Apple Inc.,1,1065680.0,,Trii,COP,1100000.0,1.66%,Crecimiento,Tecnologia
 IUITCO,iShares MSCI USA Industrial,21,168780.0,,Trii,COP,3402000.0,5.14%,Crecimiento,Tecnologia
 CSPXCO,iShares Core S&P 500 UCITS ETF,1,2640500.0,,Trii,COP,2640000.0,3.99%,Crecimiento,Indexado
@@ -58,7 +58,7 @@ ACWI,iShares MSCI ACWI ETF,0.0,0.0,,Watchlist,USD,0.0,0%,Crecimiento,Global
 BMRN,BioMarin Pharmaceutical,0.0,0.0,,Watchlist,USD,0.0,0%,Crecimiento,Biotecnologia
 ENPH,Enphase Energy,0.0,0.0,,Watchlist,USD,0.0,0%,Crecimiento,Energia Renovable
 IDU,iShares U.S. Utilities ETF,3.62589,109.2652,2026-10-27,Hapi,USD,400,0%,Defensiva,Utilities
-IEFA,iShares Core MSCI EAFE ETF,3.44209,93.5477,2026-11-27,Hapi,USD,322,0%,Global ex-EE.UU.,Internacional
+IEFA,iShares Core MSCI EAFE ETF,4.20425,93.5477,2026-11-27,Hapi,USD,394,0%,Global ex-EE.UU.,Internacional
 JNJ,Johnson & Johnson,0.0,0.0,,Watchlist,USD,0.0,0%,Defensiva,Salud
 MCHI,iShares MSCI China ETF,0.0,0.0,,Watchlist,USD,0.0,0%,Global ex-EE.UU.,China
 NLR,Nuveen ESG Large-Cap ETF,0.0,0.0,,Watchlist,USD,0.0,0%,Crecimiento,Nuclear
@@ -82,4 +82,4 @@ XP,XP Inc.,0.0,0.0,2026-10-27,Watchlist,USD,0.0,0%,Global ex-EE.UU.,Financiero (
 DRAM,Roundhill Memory ETF,0.0,0.0,2026-11-03,Watchlist,USD,0.0,0%,Crecimiento,Technology (auto)
 NVDA,NVIDIA Corporation,2.84604,173.2532,2026-11-11,Hapi,USD,464,,Crecimiento,Tecnología (auto)
 ADP,"Automatic Data Processing, Inc.",0.32903,303.916,2026-11-11,Hapi,USD,100,,Crecimiento,Tecnología (auto)
-DGRO,iShares Core Dividend Growth ET,4.47371,80.47,2026-11-17,Hapi,USD,360,,Crecimiento,Large Value (auto)
+DGRO,iShares Core Dividend Growth ET,5.37565,80.47,2026-11-17,Hapi,USD,432,,Crecimiento,Large Value (auto)

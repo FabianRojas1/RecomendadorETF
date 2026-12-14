@@ -2,991 +2,991 @@
   "AA": {
     "desde": "2026-12-06",
     "senal": "VIGILAR|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "AAON": {
     "desde": "2026-12-06",
     "senal": "VIGILAR|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "ABNB": {
-    "desde": "2026-11-22",
-    "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|ESPERAR GATILLO",
+    "ultima_vez": "2026-12-14"
   },
   "ACMR": {
     "desde": "2026-10-18",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "ADI": {
-    "desde": "2026-12-06",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "AEIS": {
     "desde": "2026-10-18",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "AGX": {
     "desde": "2026-09-25",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "AIT": {
-    "desde": "2026-12-06",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "AM": {
-    "desde": "2026-11-29",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "AMAT": {
     "desde": "2026-10-25",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "AME": {
     "desde": "2026-11-29",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "ANET": {
     "desde": "2026-10-25",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "AOS": {
     "desde": "2026-12-06",
     "senal": "VIGILAR|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "APP": {
-    "desde": "2026-12-06",
-    "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|MANTENER",
+    "ultima_vez": "2026-12-14"
   },
   "APPF": {
-    "desde": "2026-11-08",
-    "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|ESPERAR GATILLO",
+    "ultima_vez": "2026-12-14"
   },
   "ATI": {
     "desde": "2026-11-08",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "AWI": {
-    "desde": "2026-11-29",
-    "senal": "TENER|MANTENER",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "AYI": {
-    "desde": "2026-11-29",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "AZN": {
     "desde": "2026-10-25",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "BAP": {
     "desde": "2026-10-18",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "BCPC": {
     "desde": "2026-12-06",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "BE": {
-    "desde": "2026-12-06",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "BHP": {
-    "desde": "2026-12-06",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "BJ": {
     "desde": "2026-12-06",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "BKR": {
     "desde": "2026-11-08",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "CAH": {
-    "desde": "2026-11-08",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "CBOE": {
     "desde": "2026-10-11",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "CDNS": {
     "desde": "2026-10-11",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "CGNX": {
     "desde": "2026-11-08",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "CHD": {
     "desde": "2026-10-11",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "CHE": {
     "desde": "2026-12-06",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "CHRD": {
     "desde": "2026-12-06",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "CI": {
     "desde": "2026-10-18",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "CINF": {
-    "desde": "2026-11-08",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "CL": {
     "desde": "2026-11-08",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "CNC": {
     "desde": "2026-11-29",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "COKE": {
     "desde": "2026-12-06",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "COR": {
     "desde": "2026-11-29",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "CORT": {
     "desde": "2026-11-08",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "COST": {
     "desde": "2026-11-22",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "CPA": {
     "desde": "2026-11-08",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "CPRT": {
     "desde": "2026-12-06",
     "senal": "VIGILAR|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "CRS": {
     "desde": "2026-09-25",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "CRUS": {
     "desde": "2026-12-06",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "CSL": {
     "desde": "2026-11-08",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "CTAS": {
     "desde": "2026-12-06",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "CVI": {
     "desde": "2026-11-22",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "CVLT": {
     "desde": "2026-11-08",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "CW": {
     "desde": "2026-09-25",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "DAL": {
     "desde": "2026-12-06",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "DCI": {
     "desde": "2026-12-06",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "DDOG": {
     "desde": "2026-11-08",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "DINO": {
     "desde": "2026-11-08",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "DLB": {
     "desde": "2026-11-22",
     "senal": "VIGILAR|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "DOCU": {
     "desde": "2026-12-06",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "EHC": {
     "desde": "2026-12-06",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "ELV": {
-    "desde": "2026-11-29",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "ENS": {
     "desde": "2026-10-18",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "ESTC": {
-    "desde": "2026-11-29",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "EVR": {
     "desde": "2026-09-25",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "EW": {
     "desde": "2026-11-22",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "EXEL": {
     "desde": "2026-11-22",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "EXLS": {
-    "desde": "2026-11-29",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "EXP": {
     "desde": "2026-10-04",
     "senal": "VIGILAR|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "FAST": {
     "desde": "2026-11-22",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "FCX": {
     "desde": "2026-11-08",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "FERG": {
     "desde": "2026-12-06",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "FIVE": {
-    "desde": "2026-11-22",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "FIX": {
     "desde": "2026-10-25",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "FORM": {
     "desde": "2026-10-25",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "FSLR": {
     "desde": "2026-12-06",
     "senal": "VIGILAR|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "FSS": {
-    "desde": "2026-12-06",
-    "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|ESPERAR GATILLO",
+    "ultima_vez": "2026-12-14"
   },
   "FTNT": {
     "desde": "2026-11-29",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "GE": {
     "desde": "2026-11-29",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "GMED": {
-    "desde": "2026-11-08",
-    "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|ESPERAR GATILLO",
+    "ultima_vez": "2026-12-14"
   },
   "GOOG": {
     "desde": "2026-11-08",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "GOOGL": {
     "desde": "2026-11-08",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "GWW": {
-    "desde": "2026-09-25",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "HALO": {
     "desde": "2026-11-15",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "HL": {
     "desde": "2026-10-18",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "HOOD": {
     "desde": "2026-10-11",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "HUM": {
-    "desde": "2026-11-29",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "HWM": {
     "desde": "2026-12-06",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "IBKR": {
     "desde": "2026-11-22",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "IDCC": {
     "desde": "2026-11-08",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "IDXX": {
     "desde": "2026-12-06",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "IESC": {
     "desde": "2026-10-18",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "INCY": {
-    "desde": "2026-10-04",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "INTC": {
     "desde": "2026-11-08",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "ISRG": {
     "desde": "2026-11-22",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "JKHY": {
     "desde": "2026-12-06",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "KLAC": {
     "desde": "2026-10-04",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "KNSL": {
-    "desde": "2026-12-06",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|ENTRAR AHORA",
+    "ultima_vez": "2026-12-14"
   },
   "KRYS": {
-    "desde": "2026-12-06",
-    "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|ESPERAR GATILLO",
+    "ultima_vez": "2026-12-14"
   },
   "LECO": {
     "desde": "2026-12-06",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "LGND": {
     "desde": "2026-11-29",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "LNTH": {
     "desde": "2026-09-27",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "LRCX": {
     "desde": "2026-10-25",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "LSTR": {
     "desde": "2026-10-25",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "MANH": {
-    "desde": "2026-11-29",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "MAS": {
     "desde": "2026-11-08",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "MATX": {
     "desde": "2026-11-08",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "MCK": {
-    "desde": "2026-12-06",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "MCO": {
-    "desde": "2026-12-06",
-    "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|ESPERAR GATILLO",
+    "ultima_vez": "2026-12-14"
   },
   "MDB": {
     "desde": "2026-11-08",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "MEDP": {
     "desde": "2026-11-29",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "MGY": {
     "desde": "2026-11-08",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "MLI": {
     "desde": "2026-10-25",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "MNST": {
     "desde": "2026-09-25",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "MOG-A": {
     "desde": "2026-11-15",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "MPWR": {
     "desde": "2026-11-29",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "MS": {
     "desde": "2026-11-22",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "MSA": {
-    "desde": "2026-11-29",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "MSI": {
     "desde": "2026-12-06",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "MTSI": {
     "desde": "2026-10-25",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "MU": {
     "desde": "2026-12-06",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "MUSA": {
-    "desde": "2026-09-25",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "NBIX": {
     "desde": "2026-11-08",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "NEM": {
     "desde": "2026-11-29",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "NET": {
-    "desde": "2026-11-08",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "NEU": {
     "desde": "2026-11-08",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "NFG": {
     "desde": "2026-11-08",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "NOC": {
     "desde": "2026-11-29",
     "senal": "TENER|MANTENER",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "NOK": {
     "desde": "2026-09-27",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "NOVT": {
     "desde": "2026-12-06",
     "senal": "VIGILAR|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "NTAP": {
     "desde": "2026-11-08",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "NTES": {
     "desde": "2026-11-22",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "NVS": {
-    "desde": "2026-12-06",
-    "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|ESPERAR GATILLO",
+    "ultima_vez": "2026-12-14"
   },
   "NXPI": {
     "desde": "2026-11-29",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "ODFL": {
     "desde": "2026-09-25",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "OKTA": {
     "desde": "2026-12-06",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "OLLI": {
     "desde": "2026-12-06",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "ONC": {
     "desde": "2026-11-22",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "OSK": {
-    "desde": "2026-11-29",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "P": {
     "desde": "2026-11-08",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "PAYC": {
     "desde": "2026-11-29",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "PAYX": {
-    "desde": "2026-11-08",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "PBF": {
     "desde": "2026-11-08",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "PCTY": {
     "desde": "2026-12-06",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "PEN": {
-    "desde": "2026-09-25",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "PEP": {
     "desde": "2026-12-06",
     "senal": "VIGILAR|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "PH": {
     "desde": "2026-11-29",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "PJT": {
     "desde": "2026-09-25",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "PLTR": {
     "desde": "2026-12-06",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "POOL": {
     "desde": "2026-12-06",
     "senal": "VIGILAR|ENTRAR AHORA",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "POWL": {
     "desde": "2026-10-18",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "PR": {
-    "desde": "2026-11-22",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "PSMT": {
-    "desde": "2026-12-06",
-    "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|ESPERAR GATILLO",
+    "ultima_vez": "2026-12-14"
   },
   "PSX": {
     "desde": "2026-11-22",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "PTC": {
     "desde": "2026-11-29",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "PTGX": {
     "desde": "2026-12-06",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "QCOM": {
     "desde": "2026-12-06",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "QLYS": {
     "desde": "2026-12-06",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "REGN": {
     "desde": "2026-11-29",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "RJF": {
-    "desde": "2026-11-29",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "RLI": {
-    "desde": "2026-10-18",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "RMBS": {
     "desde": "2026-10-18",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "RMD": {
     "desde": "2026-12-06",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "ROK": {
     "desde": "2026-11-08",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "RRC": {
-    "desde": "2026-12-06",
-    "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|ESPERAR GATILLO",
+    "ultima_vez": "2026-12-14"
   },
   "SAIA": {
     "desde": "2026-12-06",
     "senal": "VIGILAR|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "SAP": {
     "desde": "2026-12-06",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "SHEL": {
     "desde": "2026-11-22",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "SHW": {
-    "desde": "2026-11-15",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "SNOW": {
     "desde": "2026-11-29",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "SPXC": {
     "desde": "2026-09-25",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "SSD": {
-    "desde": "2026-10-25",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "STM": {
     "desde": "2026-11-22",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "STRL": {
     "desde": "2026-10-18",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "SYK": {
-    "desde": "2026-12-06",
-    "senal": "VIGILAR|ENTRAR AHORA",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "VIGILAR|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "SYY": {
     "desde": "2026-12-06",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "TDC": {
-    "desde": "2026-12-06",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "TECK": {
     "desde": "2026-11-22",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "TER": {
     "desde": "2026-10-25",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "TGT": {
-    "desde": "2026-10-04",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "TGTX": {
     "desde": "2026-11-15",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "THC": {
     "desde": "2026-11-29",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "TSEM": {
     "desde": "2026-10-18",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "TSLA": {
-    "desde": "2026-11-29",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   },
   "TXN": {
     "desde": "2026-11-08",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "UHS": {
     "desde": "2026-12-06",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "UNP": {
-    "desde": "2026-12-06",
-    "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|ESPERAR GATILLO",
+    "ultima_vez": "2026-12-14"
   },
   "UPS": {
     "desde": "2026-10-25",
     "senal": "VIGILAR|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "VEEV": {
     "desde": "2026-11-22",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "VIRT": {
-    "desde": "2026-11-29",
-    "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|ESPERAR GATILLO",
+    "ultima_vez": "2026-12-14"
   },
   "VLO": {
     "desde": "2026-11-08",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "VRT": {
     "desde": "2026-10-18",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "VRTX": {
     "desde": "2026-11-08",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "WDC": {
     "desde": "2026-10-18",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "WEX": {
     "desde": "2026-11-29",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "WFRD": {
     "desde": "2026-11-08",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "WMT": {
     "desde": "2026-10-25",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "WSO": {
     "desde": "2026-11-08",
     "senal": "VIGILAR|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "WST": {
     "desde": "2026-12-06",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "WTS": {
     "desde": "2026-12-06",
     "senal": "TENER|SALIR",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "WWD": {
     "desde": "2026-11-29",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "YOU": {
     "desde": "2026-10-11",
     "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "ultima_vez": "2026-12-14"
   },
   "ZWS": {
-    "desde": "2026-12-06",
-    "senal": "TENER|ESPERAR GATILLO",
-    "ultima_vez": "2026-12-06"
+    "desde": "2026-12-14",
+    "senal": "TENER|SALIR",
+    "ultima_vez": "2026-12-14"
   }
 }
